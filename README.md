@@ -93,7 +93,7 @@ No runtime capacity or query benchmark is established. The single-node design ha
 - **Spatial database source:** [PostGIS cookbook](https://github.com/ZQM-Computing/postgis-cookbook) covers database-side spatial storage; no automatic ingestion path is provided here.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the cookbook series and is not a runtime dependency.
 
-## More from this series
+### More from this series
 
 - [geonetwork-cookbook](https://github.com/ZQM-Computing/geonetwork-cookbook) — Spatial metadata catalogs, harvesting, and CSW search
 - [pgstac-cookbook](https://github.com/ZQM-Computing/pgstac-cookbook) — STAC catalogs in PostGIS, stac-fastapi APIs, bulk ingest
