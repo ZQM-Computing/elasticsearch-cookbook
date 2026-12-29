@@ -41,7 +41,7 @@ Engineers who run a local search index behind a catalog or API.
 
 The single-node example is explicitly design-only and disables Elasticsearch security. Its configuration is restricted to localhost and must never be exposed beyond a disposable development host. The repository's CI checks shell syntax, JSON/NDJSON/XML fixtures, and script contracts; it does not start Elasticsearch. Review [pattern 01](examples/01-single-node/README.md) and the security warning before any local experiment. Do not use the sample configuration as a production deployment or connect it to non-disposable data. No runtime quickstart is certified by this repository.
 
-## Patterns
+## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|----------------------|
@@ -66,16 +66,6 @@ elasticsearch-cookbook/
 - Run the disposable Elasticsearch 8.19.13 instance and verify health/version on the target host.
 - Exercise index creation, repeatable bulk indexing, query counts, and geo_point mapping against that instance.
 - Confirm the actual GeoNetwork 4.4.12 index names and UUID field mapping on Node-3/Node-4 before promoting the pairing example beyond design-stage.
-
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [geonetwork-cookbook](https://github.com/ZQM-Computing/geonetwork-cookbook) — Spatial metadata catalogs, harvesting, and CSW search
-- [pgstac-cookbook](https://github.com/ZQM-Computing/pgstac-cookbook) — STAC catalogs in PostGIS, stac-fastapi APIs, bulk ingest
-- [stac-cookbook](https://github.com/ZQM-Computing/stac-cookbook) — STAC catalog creation, item validation, search API, bulk ops
 
 ## Validation
 
@@ -103,9 +93,19 @@ No runtime capacity or query benchmark is established. The single-node design ha
 - **Spatial database source:** [PostGIS cookbook](https://github.com/ZQM-Computing/postgis-cookbook) covers database-side spatial storage; no automatic ingestion path is provided here.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the cookbook series and is not a runtime dependency.
 
+## More from this series
+
+- [geonetwork-cookbook](https://github.com/ZQM-Computing/geonetwork-cookbook) — Spatial metadata catalogs, harvesting, and CSW search
+- [pgstac-cookbook](https://github.com/ZQM-Computing/pgstac-cookbook) — STAC catalogs in PostGIS, stac-fastapi APIs, bulk ingest
+- [stac-cookbook](https://github.com/ZQM-Computing/stac-cookbook) — STAC catalog creation, item validation, search API, bulk ops
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented target is Elasticsearch 8.19.13, single-node, with a 1 GiB heap in the fleet snapshot from October 2026. Recheck the exact configuration and version on the target host before use. Keep auth enablement and live GeoNetwork mappings as unresolved fleet decisions until separately validated.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
