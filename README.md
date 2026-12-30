@@ -29,6 +29,10 @@ A **Elasticsearch cookbook** for single-node indices, mappings, and geo search. 
 
 Engineers who run a local search index behind a catalog or API.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - Elasticsearch 8.19.13 (single-node)
